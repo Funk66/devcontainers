@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "local/recursivesi/flint",
+  "model": "local/qwen4-35b-a3b",
   "lsp": true,
   "formatter": true,
   "update": "auto",
@@ -24,6 +24,9 @@
         "baseURL": "http://mbp-m4:1236/v1"
       },
       "models": {
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 (remote)"
+        },
         "incoai/Qwen3.8-27B-Splash": {
           "name": "Qwen 3.8 (remote)"
         },
@@ -42,6 +45,9 @@
         "baseURL": "http://192.168.178.100:1236/v1"
       },
       "models": {
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 (local)"
+        },
         "incoai/Qwen3.8-27B-Splash": {
           "name": "Qwen 3.8 (local)"
         },
