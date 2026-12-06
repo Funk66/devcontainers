@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "local/qwen4-35b-a3b",
+  "model": "local/qwen/qwen4-35b-a3b",
   "lsp": true,
   "formatter": true,
   "update": "auto",
@@ -9,7 +9,7 @@
   },
   "compaction": {
     "auto": true,
-    "keep": { "tokens": 50000 }
+    "keep": { "tokens": 100000 }
   },
   "permissions": [
     { "action": "read", "resource": "*", "effect": "allow" },
@@ -26,15 +26,6 @@
       "models": {
         "qwen4-35b-a3b": {
           "name": "Qwen4 (remote)"
-        },
-        "incoai/Qwen3.8-27B-Splash": {
-          "name": "Qwen 3.8 (remote)"
-        },
-        "incoai/Qwen3.6-35B-A3B-Splash": {
-          "name": "Qwen 3.6 (remote)"
-        },
-        "recursivesi/flint": {
-          "name": "Flint (remote)"
         }
       }
     },
@@ -45,17 +36,8 @@
         "baseURL": "http://192.168.178.100:1236/v1"
       },
       "models": {
-        "qwen4-35b-a3b": {
+        "qwen/qwen4-35b-a3b": {
           "name": "Qwen4 (local)"
-        },
-        "incoai/Qwen3.8-27B-Splash": {
-          "name": "Qwen 3.8 (local)"
-        },
-        "incoai/Qwen3.6-35B-A3B-Splash": {
-          "name": "Qwen 3.6 (local)"
-        },
-        "recursivesi/flint": {
-          "name": "Flint (local)"
         }
       }
     }
