@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "local/qwen/qwen4-35b-a3b",
+  "model": "local/meta/muse-glimmer-1.5",
   "lsp": true,
   "formatter": true,
   "update": "auto",
@@ -19,25 +19,31 @@
   "providers": {
     "remote": {
       "package": "aisdk:@ai-sdk/openai-compatible",
-      "name": "Bionic",
+      "name": "Tailscale",
       "settings": {
         "baseURL": "http://mbp-m4:1236/v1"
       },
       "models": {
-        "qwen4-35b-a3b": {
+        "qwen/qwen4-35b-a3b": {
           "name": "Qwen4 (remote)"
+        },
+        "meta/muse-glimmer-1.5": {
+          "name": "Glimmer 1.5 (remote)"
         }
       }
     },
     "local": {
       "package": "aisdk:@ai-sdk/openai-compatible",
-      "name": "Bionic",
+      "name": "Local",
       "settings": {
         "baseURL": "http://192.168.178.100:1236/v1"
       },
       "models": {
         "qwen/qwen4-35b-a3b": {
           "name": "Qwen4 (local)"
+        },
+        "meta/muse-glimmer-1.5": {
+          "name": "Glimmer 1.5 (local)"
         }
       }
     }

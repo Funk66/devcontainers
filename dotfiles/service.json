@@ -1,0 +1,5 @@
+{
+  "env": {
+    "OPENCODE_DISABLE_FREE_MODELS": "1"
+  }
+}

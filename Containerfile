@@ -68,6 +68,7 @@ RUN set -eux; \
 
 COPY --chown=1000:1000 dotfiles/gitconfig /home/ubuntu/.gitconfig
 COPY --chown=1000:1000 dotfiles/opencode.json /home/ubuntu/.config/opencode/opencode.json
+COPY --chown=1000:1000 dotfiles/service.json /home/ubuntu/.config/opencode/service.json
 
 USER 1000
 RUN mkdir -p ~/.local/share/nvim ~/.local/state/nvim ~/.local/state/opencode \
