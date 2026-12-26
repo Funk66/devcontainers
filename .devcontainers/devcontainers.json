@@ -1,0 +1,17 @@
+{
+  "name": "devcontainers",
+  "image": "ghcr.io/funk66/devcontainers:latest",
+  "containerUser": "ubuntu",
+  "remoteUser": "ubuntu",
+  "init": true,
+  "mounts": [
+    "source=nvim-data-${devcontainerId},target=/home/ubuntu/.local/share/nvim,type=volume",
+    "source=nvim-state-${devcontainerId},target=/home/ubuntu/.local/state/nvim,type=volume",
+    "source=opencode-state-${devcontainerId},target=/home/ubuntu/.local/state/opencode,type=volume"
+  ],
+  "remoteEnv": {
+    "TAVILY_API_KEY": "${localEnv:TAVILY_API_KEY}",
+    "GH_TOKEN": "${localEnv:GH_TOKEN}"
+  },
+  "runArgs": ["--add-host=coder.guirao.net:169.254.1.2"]
+}
